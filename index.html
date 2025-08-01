@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/uaee</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #0000ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #0000ff; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #0000ff; 
+            text-shadow: 0px 0px 8px #0000ff, 0px 0px 15px #0000ff, 0px 0px 25px #0000ff; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #0000ff; 
+            text-shadow: 0px 0px 8px #0000ff, 0px 0px 15px #0000ff, 0px 0px 25px #0000ff; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1397366472774254663/1400754970197884969/EtpeLKOXUAIt1e_.png?ex=688dca39&is=688c78b9&hm=aa2c005f74eca4ee90a053edf898ecf5577662e7bd52f3f8ff300d6ea798fc4a&" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://cdn.discordapp.com/attachments/1397366472774254663/1400755364319985705/---------__-_.mp3?ex=688dca97&is=688c7917&hm=abb972609652bf1f17a11050471639fe2171cfc5d4a77a72489df88e915b8da5&" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="info" id="ip-info">
+        <strong>بيان صادر من عزوز المطيري شبل مطير: <span id="من فحلكم عزوز"></span></strong><br>
+        <span><strong>علي بالحرام ماتروح ياروق وياصقر وياسعد ان مالعنت والدينكم وخليتكم تندمون انكم جيتولي انا ياعزوز ماني ولد مطير يالجراح هههههههههههههههههههههه والله الجايات بتبكي على سيرفرك والخادم يضرب ويضربببب ويضرببببببب لين ما تجي تعتذر على خطاك . واحبكم ياعيالل ايلافيو سويتي هههههههههههههههههههههههههه والله انكم ارجل من ناس كانو اخواني حيكم وحي فالكم ياذيابه   ( عتب عمك ياصقر وياسعد وتخبره زين ملعن ابو سيرفرك وخرب لين ماصحت )  وخبللللل يلي تحداناا خبل يامطيرررررر </strong> <span id="كس امك ياصقر يامفتوح نياك امك انا  وربي ماتفلت ياعرصص منيي هههههه انت وسيرفرك وبيوقف قريب بس انتظر .. وسلامي لشيوخ اخوياي بس وكس امكم جميعا ماعدا قريبي واحد واخوياي و شخص واحد مع قريبي لانه مسيكين ماسوا شي بس كان يقول عزوز ماعنده سالفه هههههههه"></span></span><br>
+    </div>
+    <div class="text">discord.gg/قريب الاختصار  على عرق طيز اخت صقر</div>
+
+    <script>
+         fetch('')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
